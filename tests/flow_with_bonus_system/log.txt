@@ -1,0 +1,25 @@
+[INFO][2025-04-30 00:04:29][my_homework.tests.flow_with_bonus_system.test_bonus_system] Тест №1. Проверка валидации поля 'Имя'
+[DEBUG][2025-04-30 00:04:30][my_homework.tests.flow_with_bonus_system.test_bonus_system] Данные для заполнения полей: {'#bonus_username': '1234', '#bonus_phone': '89164346250'}
+[DEBUG][2025-04-30 00:04:30][src.helpers.utils] Имя: 1234
+[DEBUG][2025-04-30 00:04:31][src.helpers.utils] Телефон: 89164346250
+[INFO][2025-04-30 00:04:31][my_homework.tests.flow_with_bonus_system.test_bonus_system] Тест №2. Проверка валидации поля 'Имя'
+[DEBUG][2025-04-30 00:04:32][my_homework.tests.flow_with_bonus_system.test_bonus_system] Данные для заполнения полей: {'#bonus_username': 'А', '#bonus_phone': '89164346250'}
+[DEBUG][2025-04-30 00:04:32][src.helpers.utils] Имя: А
+[DEBUG][2025-04-30 00:04:32][src.helpers.utils] Телефон: 89164346250
+[INFO][2025-04-30 00:04:33][my_homework.tests.flow_with_bonus_system.test_bonus_system] Тест №3. Проверка валидации поля 'Телефон'
+[DEBUG][2025-04-30 00:04:33][my_homework.tests.flow_with_bonus_system.test_bonus_system] Данные для заполнения полей: {'#bonus_username': 'Константин', '#bonus_phone': ''}
+[DEBUG][2025-04-30 00:04:34][src.helpers.utils] Имя: Константин
+[DEBUG][2025-04-30 00:04:34][src.helpers.utils] Телефон: 
+[INFO][2025-04-30 00:04:34][my_homework.tests.flow_with_bonus_system.test_bonus_system] Тест №4. Проверка валидации поля 'Телефон'
+[DEBUG][2025-04-30 00:04:35][my_homework.tests.flow_with_bonus_system.test_bonus_system] Данные для заполнения полей: {'#bonus_username': 'Константин', '#bonus_phone': 'qwerty'}
+[DEBUG][2025-04-30 00:04:35][src.helpers.utils] Имя: Константин
+[DEBUG][2025-04-30 00:04:36][src.helpers.utils] Телефон: qwerty
+[INFO][2025-04-30 00:04:36][my_homework.tests.flow_with_bonus_system.test_bonus_system] Тест №5. Проверка валидации поля 'Телефон'
+[DEBUG][2025-04-30 00:04:37][my_homework.tests.flow_with_bonus_system.test_bonus_system] Данные для заполнения полей: {'#bonus_username': 'Константин', '#bonus_phone': '25'}
+[DEBUG][2025-04-30 00:04:37][src.helpers.utils] Имя: Константин
+[DEBUG][2025-04-30 00:04:38][src.helpers.utils] Телефон: 25
+[INFO][2025-04-30 00:04:38][my_homework.tests.flow_with_bonus_system.test_bonus_system] Проверка работы бонусной системы
+[DEBUG][2025-04-30 00:04:39][src.helpers.utils] Имя: Евсей
+[DEBUG][2025-04-30 00:04:39][src.helpers.utils] Телефон: 81313558424
+[DEBUG][2025-04-30 00:04:39][src.helpers.utils] Аллерт принят
+[DEBUG][2025-04-30 00:04:46][my_homework.tests.flow_with_bonus_system.test_bonus_system] Текст на странице: ваша карта оформлена!

@@ -1,0 +1,15 @@
+[INFO][2025-05-01 23:14:04][my_homework.tests.basic_client_flow.test_placing_order] Кейс №11. Оформление заказа с выбором варианта оплаты 'При доставке заказа'
+[DEBUG][2025-05-01 23:14:05][src.helpers.utils] Имя пользователя: Jason7089
+[DEBUG][2025-05-01 23:14:07][src.helpers.utils] Адрес почты: akirby@example.net
+[DEBUG][2025-05-01 23:14:08][src.helpers.utils] Пароль: e3u7nA857pL6Hj7z!NVO
+[INFO][2025-05-01 23:14:11][src.helpers.utils] Навести курсор мыши на любую пиццу
+[DEBUG][2025-05-01 23:14:11][src.helpers.add_to_cart] Выбрана 'ПИЦЦА «КАК У БАБУШКИ»'
+[DEBUG][2025-05-01 23:14:12][src.helpers.utils] Стоимость пиццы: 480.0₽
+[DEBUG][2025-05-01 23:14:13][src.helpers.utils] Имя: Ипат
+[DEBUG][2025-05-01 23:14:14][src.helpers.utils] Фамилию: Овчинникова
+[DEBUG][2025-05-01 23:14:15][src.helpers.utils] Адрес: пр. Глинки, д. 83
+[DEBUG][2025-05-01 23:14:15][src.helpers.utils] Город/населенный пункт: с. Балашов
+[DEBUG][2025-05-01 23:14:16][src.helpers.utils] Область: Ямало-Ненецкий АО
+[DEBUG][2025-05-01 23:14:17][src.helpers.utils] Почтовый индекс: 070221
+[DEBUG][2025-05-01 23:14:18][src.helpers.utils] Телефон: 80014534354
+[DEBUG][2025-05-01 23:14:18][my_homework.tests.basic_client_flow.test_placing_order] Сумма заказа 480.0 рублей

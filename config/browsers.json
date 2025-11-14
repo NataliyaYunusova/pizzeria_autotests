@@ -1,0 +1,11 @@
+{
+  "chrome": {
+    "default": "133.0",
+    "versions": {
+      "133.0": {
+        "image": ["/home/nata/miniconda3/envs/skillbox_testing/lib/python3.12/site-packages/chromedriver_autoinstaller/133/chromedriver"],
+        "port": "4444"
+      }
+    }
+  }
+}

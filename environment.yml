@@ -1,0 +1,14 @@
+name: skillbox_testing
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.8
+  - requests
+  - selenium
+  - pytest
+  - pytest-selenium
+  - chromedriver-autoinstaller
+  - pip:
+  - allure-pytest
+  - flake8
+  - pytest-playwright
